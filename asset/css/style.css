@@ -320,46 +320,101 @@ body {
 }
 
 /* benefit */
+/* =========================
+   BENEFIT SECTION (RESPONSIVE)
+   ========================= */
 .benefit {
-    padding: 100px 40px 90px;
-    background-color: white;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  padding: 100px 40px 90px;
+  background-color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
 }
 
+/* Judul Section */
 .benefits {
-    text-align: center;
-    margin-bottom: 40px;
-    padding: 0 20px;
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 0 20px;
 }
 
 .benefits h3 {
-    color: #0b3b54;
-    font-size: clamp(24px, 4vw, 32px);
-    font-weight: 700;
+  color: #0b3b54;
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 700;
 }
 
+/* Container kartu */
 .cra {
-    display: flex;
-    gap: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* agar otomatis turun ke bawah kalau sempit */
+  gap: 30px;
 }
 
+/* Kartu */
 .cards {
-    background: var(--card);
-    max-width: 40%;
-    padding: 40px 24px;
-    border-radius: 14px;
-    text-align: center;
-    box-shadow: 0 8px 28px rgba(9, 31, 49, 0.08);
-    font-weight: 600;
-    font-size: 14px;
-    color: #0b3b54;
-    transition: transform 0.3s, box-shadow 0.3s;
+  background: var(--card, #ffffff);
+  flex: 1 1 300px; /* fleksibel menyesuaikan lebar */
+  max-width: 40%;
+  padding: 40px 24px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 8px 28px rgba(9, 31, 49, 0.08);
+  font-weight: 600;
+  font-size: 14px;
+  color: #0b3b54;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .cards:hover {
-        transform: translateY(-4px);
-    box-shadow: 0 12px 36px rgba(9, 31, 49, 0.12);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(9, 31, 49, 0.12);
 }
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablet (max-width: 900px) → 2 kolom */
+@media (max-width: 900px) {
+  .benefit {
+    padding: 80px 30px;
+  }
+
+  .cra {
+    gap: 24px;
+  }
+
+  .cards {
+    max-width: 45%;
+    font-size: 13.5px;
+    padding: 32px 20px;
+  }
+}
+
+/* Mobile (max-width: 600px) → 1 kolom */
+@media (max-width: 600px) {
+  .benefit {
+    padding: 60px 20px;
+  }
+
+  .benefits h3 {
+    font-size: 22px;
+  }
+
+  .cra {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .cards {
+    max-width: 100%;
+    width: 100%;
+    padding: 28px 18px;
+    font-size: 13px;
+  }
+}
+
 
 /* ===================== PESAN / TESTIMONI ===================== */
 .pesan {
