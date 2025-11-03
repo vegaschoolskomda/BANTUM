@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Produk - Marketplace Sederhana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/kategori.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"><img src="../img/LOGO_BANTUM.png" alt="Logo Bantum"></div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="makanan.html">Produk</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                </ul>
+            </nav>
+            <div class="right-nav">
+                <a class="contact" href="#">Kontak</a>
+                <span class="sep">|</span>
+                <a class="login" href="daftar.html">Masuk</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-section">
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/baju1.png', 'Deskripsi singkat produk ini yang sangat menarik dan berkualitas tinggi.', 'Alamat: Jl Rukun 2, Kel. Curug, Kec. Bojongsari, Kota Depok, Jawa Barat', 'Nomor Penjual:  089517749140')">
+                <img src="../img/baju1.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>pakaian online</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jl+Rukun+2+Curug+Bojongsari+Depok" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/baju.png', 'Deskripsi : Produk yg dtawarkan seperti 1.pakaian anak&dewasa 2.sepatu /sendal wanita 3.tas 4.perlengkapan tidur seperti bathcover&seprei 5.hijab 6.pakaian muslim 7.perlengkapan sholat&lain-lain.', 'Alamat: Jl.duri Bangkit Rt 03 Rw 09 No.5 Kec:tambora Jakarta Barat, Kel. Jembatan Besi, Kec. Tambora, Kota Adm. Jakarta Barat, Dki Jakarta', 'Nomor Penjual: 085883189917')">
+                <img src="../img/baju.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Arshylla.online shop</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jln+Duri+Bangkit+Rt+03+Rw+09+Jembatan+Besi+Tambora+Jakarta+Barat" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/baju1.png', 'Deskripsi singkat produk ini yang sangat menarik dan berkualitas tinggi.', 'Alamat: Jl Rukun 2, Kel. Curug, Kec. Bojongsari, Kota Depok, Jawa Barat', 'Nomor Penjual:  089517749140')">
+                <img src="../img/baju1.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>pakaian online</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jl+Rukun+2+Curug+Bojongsari+Depok" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/baju.png', 'Deskripsi : Produk yg dtawarkan seperti 1.pakaian anak&dewasa 2.sepatu /sendal wanita 3.tas 4.perlengkapan tidur seperti bathcover&seprei 5.hijab 6.pakaian muslim 7.perlengkapan sholat&lain-lain.', 'Alamat: Jl.duri Bangkit Rt 03 Rw 09 No.5 Kec:tambora Jakarta Barat, Kel. Jembatan Besi, Kec. Tambora, Kota Adm. Jakarta Barat, Dki Jakarta', 'Nomor Penjual: 085883189917')">
+                <img src="../img/baju.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Arshylla.online shop</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jln+Duri+Bangkit+Rt+03+Rw+09+Jembatan+Besi+Tambora+Jakarta+Barat" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/baju1.png', 'Deskripsi singkat produk ini yang sangat menarik dan berkualitas tinggi.', 'Alamat: Jl Rukun 2, Kel. Curug, Kec. Bojongsari, Kota Depok, Jawa Barat', 'Nomor Penjual:  089517749140')">
+                <img src="../img/baju1.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>pakaian online</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jl+Rukun+2+Curug+Bojongsari+Depok" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/baju.png', 'Deskripsi : Produk yg dtawarkan seperti 1.pakaian anak&dewasa 2.sepatu /sendal wanita 3.tas 4.perlengkapan tidur seperti bathcover&seprei 5.hijab 6.pakaian muslim 7.perlengkapan sholat&lain-lain.', 'Alamat: Jl.duri Bangkit Rt 03 Rw 09 No.5 Kec:tambora Jakarta Barat, Kel. Jembatan Besi, Kec. Tambora, Kota Adm. Jakarta Barat, Dki Jakarta', 'Nomor Penjual: 085883189917')">
+                <img src="../img/baju.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Arshylla.online shop</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jln+Duri+Bangkit+Rt+03+Rw+09+Jembatan+Besi+Tambora+Jakarta+Barat" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/baju1.png', 'Deskripsi singkat produk ini yang sangat menarik dan berkualitas tinggi.', 'Alamat: Jl Rukun 2, Kel. Curug, Kec. Bojongsari, Kota Depok, Jawa Barat', 'Nomor Penjual:  089517749140')">
+                <img src="../img/baju1.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>pakaian online</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jl+Rukun+2+Curug+Bojongsari+Depok" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/baju.png', 'Deskripsi : Produk yg dtawarkan seperti 1.pakaian anak&dewasa 2.sepatu /sendal wanita 3.tas 4.perlengkapan tidur seperti bathcover&seprei 5.hijab 6.pakaian muslim 7.perlengkapan sholat&lain-lain.', 'Alamat: Jl.duri Bangkit Rt 03 Rw 09 No.5 Kec:tambora Jakarta Barat, Kel. Jembatan Besi, Kec. Tambora, Kota Adm. Jakarta Barat, Dki Jakarta', 'Nomor Penjual: 085883189917')">
+                <img src="../img/baju.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Arshylla.online shop</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jln+Duri+Bangkit+Rt+03+Rw+09+Jembatan+Besi+Tambora+Jakarta+Barat" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Tambahkan lebih banyak produk jika diperlukan -->
+        </div>
+
+        <div class="sidebar">
+            <div class="search-bar">
+                <input type="text" placeholder="Cari produk...">
+                <button>Telusuri</button>
+            </div>
+            <div class="categories">
+                <h4>Pilihan Kategori</h4>
+                <a href="makanan.html">
+                    <button>Makanan</button>
+                </a>
+                <a href="minuman.html">
+                    <button>Minuman</button>
+                </a>
+                <a href="kerajinan.html">
+                    <button>Kerajinan</button>
+                </a>
+                <a href="#">
+                    <button>Fashion</button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-left">
+                <img id="modalImage" src="" alt="Produk">
+            </div>
+            <div class="modal-right">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <p id="modalAddress" class="address"></p>
+                <p id="modalPhone" class="phone"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Marketplace Produk. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function openModal(title, imageSrc, description, address, phone) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalImage').src = imageSrc;
+            document.getElementById('modalDescription').textContent = description;
+            document.getElementById('modalAddress').textContent = address;
+            document.getElementById('modalPhone').textContent = phone;
+            document.getElementById('productModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('productModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

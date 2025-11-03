@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Produk - Marketplace Sederhana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/kategori.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"><img src="../img/LOGO_BANTUM.png" alt="Logo Bantum"></div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="makanan.html">Produk</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                </ul>
+            </nav>
+            <div class="right-nav">
+                <a class="contact" href="#">Kontak</a>
+                <span class="sep">|</span>
+                <a class="login" href="daftar.html">Masuk</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-section">
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/Depot NuriS Victory.png', 'Deskripsi : Kami menjual makanan nasi sambelan atau nasi tabokan', 'Alamat: Gresik 54, Kel. Perak Barat, Kec. Krembangan, Kota Surabaya, Jawa Timur', 'Nomor Penjual:  085649891655')">
+                <img src="../img/Depot NuriS Victory.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>Depot Nuri"S Victory</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gresik+54+Kel.+Perak+Barat+Krembangan+Surabaya+Jawa+Timur" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/rotiok.png', 'Deskripsi : Produk aneka roti  roti manis, roti asin, roti isi, brownies Kue kering  kastengel, semprit, kue kacang, cookies chococip, dll, Kue tradisional,  kue putu, klepon, nagasari, wajik, dll, Kami menerima pemesanan roti dan kue untuk acara-acara khusus, seperti ulang tahu, hajatan, acara kantor, dll. Pemesanan dapat dilakukan melalui telepon, email, maupun whatsapp.', 'Alamat:  Sembungharjo 05/02, Kel. Sembungharjo, Kec. Genuk, Kota Semarang, Jawa Tengah', 'Nomor Penjual: 0899-9111-208')">
+                <img src="../img/rotiok.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>RotiOk</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sembungharjo+05/02+Kel.+Sembungharjo+Kec.+Genuk+Semarang+Jawa+Tengah" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/risol.png', 'Deskripsi : Risol chaa food adalah usaha rumahan yg menjual berbagai jenis makanan dan minuman seperti aneka risol , aneka ricebowl, aneka jus atau minuman lainnya seperti cendol kecebong . produk dijual melalui sosial media, merchant gofood, shoppe food, atau orang orang terdekat. Target pasarnya disemua kalangan dewasa ataupun anak anak . produk yg dijual menjaga kualitas rasa dan kebersihan nya.', 'Alamat: Jl Starban Gg Citra No.9 Medan, Kel. Polonia, Kec. Medan Polonia, Kota Medan, Sumatera Utara', 'Nomor Penjual:  083121102304')">
+                <img src="../img/risol.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>Risol chaa food</h3>
+                   <a href="https://www.google.com/maps/search/?api=1&query=Jl+Starban+Gg+Citra+No.9+Kel.+Polonia+Kec.+Medan+Polonia+Kota+Medan+Sumatera+Utara" target="_blank">📍 Lihat Lokasi</a>
+
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/rotiok.png', 'Deskripsi : Produk aneka roti  roti manis, roti asin, roti isi, brownies Kue kering  kastengel, semprit, kue kacang, cookies chococip, dll, Kue tradisional,  kue putu, klepon, nagasari, wajik, dll, Kami menerima pemesanan roti dan kue untuk acara-acara khusus, seperti ulang tahu, hajatan, acara kantor, dll. Pemesanan dapat dilakukan melalui telepon, email, maupun whatsapp.', 'Alamat:  Sembungharjo 05/02, Kel. Sembungharjo, Kec. Genuk, Kota Semarang, Jawa Tengah', 'Nomor Penjual: 0899-9111-208')">
+                <img src="../img/rotiok.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>RotiOk</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sembungharjo+05/02+Kel.+Sembungharjo+Kec.+Genuk+Semarang+Jawa+Tengah" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/Depot NuriS Victory.png', 'Deskripsi : Kami menjual makanan nasi sambelan atau nasi tabokan', 'Alamat: Gresik 54, Kel. Perak Barat, Kec. Krembangan, Kota Surabaya, Jawa Timur', 'Nomor Penjual:  085649891655')">
+                <img src="../img/Depot NuriS Victory.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>Depot Nuri"S Victory</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gresik+54+Kel.+Perak+Barat+Krembangan+Surabaya+Jawa+Timur" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/rotiok.png', 'Deskripsi : Produk aneka roti  roti manis, roti asin, roti isi, brownies Kue kering  kastengel, semprit, kue kacang, cookies chococip, dll, Kue tradisional,  kue putu, klepon, nagasari, wajik, dll, Kami menerima pemesanan roti dan kue untuk acara-acara khusus, seperti ulang tahu, hajatan, acara kantor, dll. Pemesanan dapat dilakukan melalui telepon, email, maupun whatsapp.', 'Alamat:  Sembungharjo 05/02, Kel. Sembungharjo, Kec. Genuk, Kota Semarang, Jawa Tengah', 'Nomor Penjual: 0899-9111-208')">
+                <img src="../img/rotiok.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>RotiOk</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sembungharjo+05/02+Kel.+Sembungharjo+Kec.+Genuk+Semarang+Jawa+Tengah" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/Depot NuriS Victory.png', 'Deskripsi : Kami menjual makanan nasi sambelan atau nasi tabokan', 'Alamat: Gresik 54, Kel. Perak Barat, Kec. Krembangan, Kota Surabaya, Jawa Timur', 'Nomor Penjual:  085649891655')">
+                <img src="../img/Depot NuriS Victory.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>Depot Nuri"S Victory</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gresik+54+Kel.+Perak+Barat+Krembangan+Surabaya+Jawa+Timur" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/rotiok.png', 'Deskripsi : Produk aneka roti  roti manis, roti asin, roti isi, brownies Kue kering  kastengel, semprit, kue kacang, cookies chococip, dll, Kue tradisional,  kue putu, klepon, nagasari, wajik, dll, Kami menerima pemesanan roti dan kue untuk acara-acara khusus, seperti ulang tahu, hajatan, acara kantor, dll. Pemesanan dapat dilakukan melalui telepon, email, maupun whatsapp.', 'Alamat:  Sembungharjo 05/02, Kel. Sembungharjo, Kec. Genuk, Kota Semarang, Jawa Tengah', 'Nomor Penjual: 0899-9111-208')">
+                <img src="../img/rotiok.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>RotiOk</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sembungharjo+05/02+Kel.+Sembungharjo+Kec.+Genuk+Semarang+Jawa+Tengah" target="_blank">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Tambahkan lebih banyak produk jika diperlukan -->
+        </div>
+
+        <div class="sidebar">
+            <div class="search-bar">
+                <input type="text" placeholder="Cari produk...">
+                <button>Telusuri</button>
+            </div>
+            <div class="categories">
+                <h4>Pilihan Kategori</h4>
+                <a href="#">
+                    <button>Makanan</button>
+                </a>
+                <a href="minuman.html">
+                    <button>Minuman</button>
+                </a>
+                <a href="kerajinan.html">
+                    <button>Kerajinan</button>
+                </a>
+                <a href="fashion.html">
+                    <button>Fashion</button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-left">
+                <img id="modalImage" src="" alt="Produk">
+            </div>
+            <div class="modal-right">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <p id="modalAddress" class="address"></p>
+                <p id="modalPhone" class="phone"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Marketplace Produk. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function openModal(title, imageSrc, description, address, phone) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalImage').src = imageSrc;
+            document.getElementById('modalDescription').textContent = description;
+            document.getElementById('modalAddress').textContent = address;
+            document.getElementById('modalPhone').textContent = phone;
+            document.getElementById('productModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('productModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

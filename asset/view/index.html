@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantum - Beranda</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"><img src="../img/LOGO_BANTUM.png" alt="Logo Bantum"></div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="makanan.html">Produk</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                </ul>
+            </nav>
+            <div class="right-nav">
+                <a class="contact" href="#">Kontak</a>
+                <span class="sep">|</span>
+                <a class="login" href="daftar.html">Masuk</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Carousel Gambar untuk Poster Produk UMKM -->
+<section class="hero">
+
+    <div class="hero-overlay">
+        <h1>BANTU UMKM, MENUJU KESUKSESAN!.</h1>
+        <p>Temukan produk unik dari UMKM lokal, jual produk Anda dengan mudah, dan dukung ekonomi kreatif Indonesia. Mulai perjalanan sukses Anda hari ini!</p>
+        <div class="buttons">
+            <a href="#belanja" class="btn btn-primary">Belanja Sekarang</a>
+            <a href="#jual" class="btn btn-secondary">Jual Produk Anda</a>
+        </div>
+    </div>
+    <div class="right-poster">
+        <div class="right">
+            <img src="../img/image.png" alt="">
+            <img src="../img/image1.png" alt="">
+            <img src="../img/image2.png" alt="">
+        </div>
+    </div>
+    <script>
+        // Ambil semua gambar di bagian right-poster
+const heroImages = document.querySelectorAll('.right-poster img');
+let current = 0;
+
+function changeImage() {
+  heroImages[current].classList.remove('active');
+  current = (current + 1) % heroImages.length;
+  heroImages[current].classList.add('active');
+}
+
+// Ganti gambar setiap 3 detik
+setInterval(changeImage, 3000);
+
+    </script>
+</section>
+
+        <div class="container">
+            <div class="search-card">
+                <div class="search-inner">
+                    <input type="search" placeholder="Telusuri Produk Lokal Sekarang">
+                    <button class="btn-search">TELUSURI</button>
+                </div>
+                <div class="search-tags">
+                    <span>Jelajahi berbagai produk dari pengguna LinkUMKM</span>
+                    <br>
+                    <div class="tags">
+                        <a href="makanan.html">
+                            <span class="tag">Makanan</span>
+                        </a>
+                        <a href="minuman.html">
+                            <span class="tag">Minuman</span>
+                        </a>
+                        <a href="fashion.html">
+                            <span class="tag">Fashion</span>
+                        </a>
+                        <a href="kerajinan.html">
+                            <span class="tag">Kerajinan</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+<br><br><br><br><br>
+        <section class="bangun-cepat">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Bangun Cepat Usaha Mu dengan Bantum</h2>
+                </div>
+                <div class="card-grid">
+                    <div class="card">
+                        <b> 1. Daftar dan Masuk</b>
+                        <p>Lakukan daftar serta masuk ke akun anda terlebih dahulu.</p>
+                    </div>
+                    <div class="card">
+                        <b> 2. Pilih Kategori Usaha</b>
+                        <p>Tentukan bidang usahamu makanan, minuman, fashion, atau kerajinan agar produkmu mudah ditemukan pembeli.</p>
+                    </div>
+                    <div class="card">
+                        <b> 3. Unggah Produk Kamu!</b>
+                        <p>Tambahkan foto, deskripsi, dan harga produk agar pembeli bisa langsung melihat keunggulan bisnismu.</p>
+                    </div>
+                    <div class="card">
+                        <b> 4. Mulai Berkembang</b>
+                        <p>Dapatkan promosi, dukungan digital, dan jangkauan pasar lebih luas bersama Bantum!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+<br><br><br><br><br>
+        <section class="benefit">
+            <div class="benefits">
+                <h3>Keuntungan Kamu Bergabung di Bantum!</h3>
+                <p>Bantum adalah platform terpercaya untuk membantu Usaha Mikro, Kecil, dan Menengah (UMKM) Indonesia. Bergabunglah sekarang dan rasakan 4 keuntungan utama sebagai penjual atau pembeli produk lokal yang autentik dan berkualitas tinggi.</p>
+            </div>
+                <div class="cra">
+                    <div class="cards">
+                        <h4>Akses Pasar Lebih Luas</h4>
+                        <p>Jual atau beli produk UMKM ke ribuan orang di seluruh Indonesia tanpa batasan geografis. Tingkatkan jangkauan bisnis Anda dengan mudah!</p>
+                    </div>
+                    <div class="cards">
+                        <h4>Biaya Rendah dan Transparan</h4>
+                        <p>Daftar gratis, tanpa biaya tersembunyi. Komisi kecil dan hemat, cocok untuk UMKM yang ingin berkembang tanpa beban finansial besar.</p>
+                    </div>
+                    <div class="cards">
+                        <h4>Dukungan Produk Lokal Berkualitas</h4>
+                        <p>Temukan produk asli Indonesia dengan harga terjangkau. Sebagai penjual, promosikan brand Anda; sebagai pembeli, dapatkan barang unik sambil mendukung ekonomi lokal.</p>
+                    </div>
+                    <div class="cards">
+                        <h4>Keamanan dan Kemudahan</h4>
+                        <p>Transaksi aman dengan sistem escrow, pengiriman cepat, dan antarmuka user-friendly. Belanja atau jual dari rumah tanpa ribet!</p>
+                    </div>
+                </div>
+            </section>
+
+        <section class="pesan">
+            <div class="container pesan-inner">
+                <div class="pesan-left">
+                    <h3>PESAN, KESAN, KRITIK DARI PENGGUNA.</h3>
+                    <div class="testimonials">
+                        <div class="testimonial">
+                            <div class="testimonial-avatar"></div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-name">UMKM Sukses</div>
+                                <div class="testimonial-text">"Aplikasi ini sangat membantu usaha kecil saya untuk berkembang lebih pesat. Interface-nya mudah dipahami dan fitur-fiturnya lengkap."</div>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <div class="testimonial-avatar"></div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-name">Toko Online</div>
+                                <div class="testimonial-text">"Mudah digunakan dan proses upload produk sangat cepat. Customer support juga responsif ketika ada kendala."</div>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <div class="testimonial-avatar"></div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-name">Pengrajin Lokal</div>
+                                <div class="testimonial-text">"Platform yang sempurna untuk UMKM lokal. Saya bisa menjangkau lebih banyak pelanggan dengan mudah."</div>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <div class="testimonial-avatar"></div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-name">Kuliner Nusantara</div>
+                                <div class="testimonial-text">"Support yang ramah dan informatif. Sangat membantu bagi pemula seperti saya yang baru memulai bisnis online."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pesan-right">
+                    <form class="feedback-form">
+                        <label>Nama</label>
+                        <input type="text" placeholder="Nama lengkap">
+                        <label>Email</label>
+                        <input type="email" placeholder="Email">
+                        <label>Pesan</label>
+                        <textarea placeholder="Tulis pesan, kritik, atau saran"></textarea>
+                        <button type="submit" class="btn-submit">Kirim</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="containers">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <div class="logo-icon"><img src="../img/LOGO_BANTUM.png" alt="Logo Bantum"></div>
+                    </div>
+                    <p class="footer-tagline">Simpel, Cepat, Siap-Pakai</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigasi</h4>
+                        <ul>
+                            <li><a href="#">Beranda</a></li>
+                            <li><a href="#">Produk</a></li>
+                            <li><a href="#">Galeri</a></li>
+                            <li><a href="#">About</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Dukungan</h4>
+                        <ul>
+                            <li><a href="#">Sistem Layanan</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Business Pact Selling</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="../js/index.js"></script>
+
+</body>
+</html>

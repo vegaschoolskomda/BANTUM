@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Produk - Marketplace Sederhana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/kategori.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon"><img src="../img/LOGO_BANTUM.png" alt="Logo Bantum"></div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="makanan.html">Produk</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                </ul>
+            </nav>
+            <div class="right-nav">
+                <a class="contact" href="#">Kontak</a>
+                <span class="sep">|</span>
+                <a class="login" href="daftar.html">Masuk</a>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="product-section">
+            <!-- Contoh produk 1 -->
+            <div class="product-card" onclick="openModal('Produk 1', '../img/kerajinan.png', 'Deskripsi : Kami membuat produk ukiran kayu, dekorasi rumah, bofen, angin2,tempat keris', 'Jl Kemasan Kg 3/390 Basen Rt 16 Rw 04 Purbayan, Kotagede, Yogyakarta , Kel. Purbayan, Kec. Kotagede, Kota Yogyakarta, Daerah Istimewa Yogyakarta', 'Nomor Penjual:  08994539997')">
+                <img src="../img/kerajinan.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>KAJENG ART KOTAGEDE</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8239,110.4022" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/kerajinan1.png', 'Deskripsi : Produksi segala jenis furniture, mebel, seperti tempat duduk, meja makan, lemari, tempat tidur, dll dengan bahan baku kayu berkualitas.', 'Alamat: Kutayu Krajan Iii Rt.004 Rw.003, Kel. Kutayu, Kec. Tonjong, Kab. Brebes, Jawa Tengah', 'Nomor Penjual: 081281230961')">
+                <img src="../img/kerajinan1.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Mekar Melati Club Furniture</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kutayu+Krajan+III+Tonjong+Brebes" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <div class="product-card" onclick="openModal('Produk 1', '../img/kerajinan.png', 'Deskripsi : Kami membuat produk ukiran kayu, dekorasi rumah, bofen, angin2,tempat keris', 'Jl Kemasan Kg 3/390 Basen Rt 16 Rw 04 Purbayan, Kotagede, Yogyakarta , Kel. Purbayan, Kec. Kotagede, Kota Yogyakarta, Daerah Istimewa Yogyakarta', 'Nomor Penjual:  08994539997')">
+                <img src="../img/kerajinan.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>KAJENG ART KOTAGEDE</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8239,110.4022" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/kerajinan1.png', 'Deskripsi : Produksi segala jenis furniture, mebel, seperti tempat duduk, meja makan, lemari, tempat tidur, dll dengan bahan baku kayu berkualitas.', 'Alamat: Kutayu Krajan Iii Rt.004 Rw.003, Kel. Kutayu, Kec. Tonjong, Kab. Brebes, Jawa Tengah', 'Nomor Penjual: 081281230961')">
+                <img src="../img/kerajinan1.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Mekar Melati Club Furniture</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kutayu+Krajan+III+Tonjong+Brebes" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <div class="product-card" onclick="openModal('Produk 1', '../img/kerajinan.png', 'Deskripsi : Kami membuat produk ukiran kayu, dekorasi rumah, bofen, angin2,tempat keris', 'Jl Kemasan Kg 3/390 Basen Rt 16 Rw 04 Purbayan, Kotagede, Yogyakarta , Kel. Purbayan, Kec. Kotagede, Kota Yogyakarta, Daerah Istimewa Yogyakarta', 'Nomor Penjual:  08994539997')">
+                <img src="../img/kerajinan.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>KAJENG ART KOTAGEDE</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8239,110.4022" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/kerajinan1.png', 'Deskripsi : Produksi segala jenis furniture, mebel, seperti tempat duduk, meja makan, lemari, tempat tidur, dll dengan bahan baku kayu berkualitas.', 'Alamat: Kutayu Krajan Iii Rt.004 Rw.003, Kel. Kutayu, Kec. Tonjong, Kab. Brebes, Jawa Tengah', 'Nomor Penjual: 081281230961')">
+                <img src="../img/kerajinan1.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Mekar Melati Club Furniture</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kutayu+Krajan+III+Tonjong+Brebes" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <div class="product-card" onclick="openModal('Produk 1', '../img/kerajinan.png', 'Deskripsi : Kami membuat produk ukiran kayu, dekorasi rumah, bofen, angin2,tempat keris', 'Jl Kemasan Kg 3/390 Basen Rt 16 Rw 04 Purbayan, Kotagede, Yogyakarta , Kel. Purbayan, Kec. Kotagede, Kota Yogyakarta, Daerah Istimewa Yogyakarta', 'Nomor Penjual:  08994539997')">
+                <img src="../img/kerajinan.png" alt="Produk 1">
+                <div class="product-info">
+                    <h3>KAJENG ART KOTAGEDE</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8239,110.4022" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+            <!-- Contoh produk 2 -->
+            <div class="product-card" onclick="openModal('Produk 2', '../img/kerajinan1.png', 'Deskripsi : Produksi segala jenis furniture, mebel, seperti tempat duduk, meja makan, lemari, tempat tidur, dll dengan bahan baku kayu berkualitas.', 'Alamat: Kutayu Krajan Iii Rt.004 Rw.003, Kel. Kutayu, Kec. Tonjong, Kab. Brebes, Jawa Tengah', 'Nomor Penjual: 081281230961')">
+                <img src="../img/kerajinan1.png" alt="Produk 2">
+                <div class="product-info">
+                    <h3>Mekar Melati Club Furniture</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kutayu+Krajan+III+Tonjong+Brebes" target="_blank" class="map-btn">📍 Lihat Lokasi</a>
+                </div>
+            </div>
+
+            <!-- Tambahkan lebih banyak produk jika diperlukan -->
+        </div>
+
+        <div class="sidebar">
+            <div class="search-bar">
+                <input type="text" placeholder="Cari produk...">
+                <button>Telusuri</button>
+            </div>
+            <div class="categories">
+                <h4>Pilihan Kategori</h4>
+                <a href="makanan.html">
+                    <button>Makanan</button>
+                </a>
+                <a href="minuman.html">
+                    <button>Minuman</button>
+                </a>
+                <a href="#">
+                    <button>Kerajinan</button>
+                </a>
+                <a href="fashion.html">
+                    <button>Fashion</button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-left">
+                <img id="modalImage" src="" alt="Produk">
+            </div>
+            <div class="modal-right">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <p id="modalAddress" class="address"></p>
+                <p id="modalPhone" class="phone"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Marketplace Produk. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function openModal(title, imageSrc, description, address, phone) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalImage').src = imageSrc;
+            document.getElementById('modalDescription').textContent = description;
+            document.getElementById('modalAddress').textContent = address;
+            document.getElementById('modalPhone').textContent = phone;
+            document.getElementById('productModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('productModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BantuUMKM - Login</title>
+<link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+
+<!-- Snow -->
+<div id="snow"></div>
+
+<div class="wrapper">
+
+    <!-- ====== FORM DI KIRI ====== -->
+    <div class="content">
+        <h2 id="title">Login UMKM</h2>
+
+        <form id="form">
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Masuk</button>
+        </form>
+
+        <p class="toggle">
+            Belum punya akun?
+            <a href="daftar.html">Daftar Sekarang</a>
+        </p>
+    </div>
+
+    <!-- ====== GAMBAR DI KANAN ====== -->
+    <div class="side"></div>
+</div>
+
+<!-- Tombol -->
+<div class="floating-buttons">
+    <button class="home-btn" onclick="window.location.href='index.html'">← Beranda</button>
+</div>
+
+<script>
+/* Snow Effect */
+setInterval(()=>{
+ let s=document.createElement("div");
+ s.className="snowflake";
+ s.style.left=Math.random()*100+"vw";
+ s.style.animationDuration=2+Math.random()*3+"s";
+ document.body.appendChild(s);
+ setTimeout(()=>s.remove(),5000);
+},200);
+</script>
+
+</body>
+</html>

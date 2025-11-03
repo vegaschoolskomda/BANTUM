@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BantuUMKM - Daftar & Login</title>
+<link rel="stylesheet" href="../css/daftar.css">
+</head>
+<body>
+
+    
+
+<!-- Snow -->
+<div id="snow"></div>
+
+<div class="wrapper">
+
+    <div class="side"></div>
+
+    <div class="content">
+
+        <h2 id="title">Daftar UMKM</h2>
+
+        <form id="form">
+
+            <input type="text" placeholder="Nama Lengkap" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <input type="text" placeholder="Lokasi (contoh: Sidoarjo)" required>
+            <input type="tel" placeholder="No Telepon" required>
+
+            <select required>
+                <option value="" disabled selected>Pilih Kategori UMKM</option>
+                <option>Makanan</option>
+                <option>Minuman</option>
+                <option>Fashion</option>
+                <option>Kerajinan</option>
+            </select>
+
+            <button type="submit">Daftar Sekarang</button>
+
+        </form>
+
+        <p class="toggle">
+            Sudah punya akun?
+            <span onclick="toggle()">Login</span>
+        </p>
+        <div class="floating-buttons">
+            <button class="home-btn" onclick="window.location.href='index.html'">← Beranda</button>
+            <button class="login-btn" onclick="window.location.href='login.html'">Login</button>
+        </div>
+    </div>
+</div>
+<!-- Floating Buttons -->
+
+
+
+<script>
+/* Snow Effect */
+setInterval(()=>{
+ let s=document.createElement("div");
+ s.className="snowflake";
+ s.style.left=Math.random()*100+"vw";
+ s.style.animationDuration=2+Math.random()*3+"s";
+ document.body.appendChild(s);
+ setTimeout(()=>s.remove(),5000);
+},200);
+
+/* Form Toggle */
+let loginMode=false;
+function toggle(){
+    loginMode=!loginMode;
+    const title=document.getElementById("title");
+    const form=document.getElementById("form");
+
+    if(loginMode){
+        title.innerHTML="Login UMKM";
+        form.innerHTML=`
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button>Login</button>
+        `;
+        document.querySelector(".toggle").innerHTML=`Belum punya akun? 
+        <span onclick="toggle()">Daftar</span>`;
+    } else {
+        location.reload();
+    }
+}
+</script>
+
+</body>
+</html>
